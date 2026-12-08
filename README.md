@@ -1,6 +1,6 @@
 # Unit 2.2 — Words That Move History
 
-English I CLT pacing calendar and planning dashboard for Unit 2.2 (Nov 10 – Dec 18, 2026), plus teacher-facing plans, decks and printables for Nov 12–20, and the Nov 19 Rhetoric Lab website. As of Dec 8 the dashboard records the RFK eulogy sequence (Dec 2–7) and the Dec 8 Transfer Check, and carries day plans for Dec 9–18.
+English I CLT pacing calendar and planning dashboard for Unit 2.2 (Nov 10 – Dec 18, 2026), plus teacher-facing plans, decks and printables for Nov 12–20, and the Nov 19 Rhetoric Lab website. As of Dec 8 the dashboard records the RFK eulogy sequence (Dec 2–8) and carries day plans for Dec 9–18 (Transfer Check, checkpoint, SBUA, revision, media center, spirit-week Friday).
 
 > **Status: PROPOSED working plan, not a district-approved calendar.** The dashboard is a coordination tool, not a record of implemented instruction.
 
